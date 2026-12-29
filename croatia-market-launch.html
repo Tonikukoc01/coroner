@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taking CompensationX to Market in Croatia</title>
+    <style>
+        @font-face {
+            font-family: 'SkemaProDisplay';
+            font-weight: 100;
+            font-style: normal;
+            src: url('../assets/webfonts/SkemaProDisplay-XLight.woff2') format('woff2'),
+                 url('../assets/webfonts/SkemaProDisplay-XLight.woff') format('woff');
+        }
+
+        @font-face {
+            font-family: 'SkemaProDisplay';
+            font-weight: 100;
+            font-style: italic;
+            src: url('../assets/webfonts/SkemaProDisplay-XLightItalic.woff2') format('woff2'),
+                 url('../assets/webfonts/SkemaProDisplay-XLightItalic.woff') format('woff');
+        }
+
+        @font-face {
+            font-family: 'SkemaProDisplay';
+            font-weight: 200;
+            font-style: normal;
+            src: url('../assets/webfonts/SkemaProDisplay-Light.woff2') format('woff2'),
+                 url('../assets/webfonts/SkemaProDisplay-Light.woff') format('woff');
+        }
+
+        @font-face {
+            font-family: 'SkemaProDisplay';
+            font-weight: 200;
+            font-style: italic;
+            src: url('../assets/webfonts/SkemaProDisplay-LightItalic.woff2') format('woff2'),
+                 url('../assets/webfonts/SkemaProDisplay-LightItalic.woff') format('woff');
+        }
+
+        @font-face {
+            font-family: 'SkemaProDisplay';
+            font-weight: 300;
+            font-style: normal;
+            src: url('../assets/webfonts/SkemaProDisplay-Medium.woff2') format('woff2'),
+                 url('../assets/webfonts/SkemaProDisplay-Medium.woff') format('woff');
+        }
+
+        @font-face {
+            font-family: 'SkemaProDisplay';
+            font-weight: 300;
+            font-style: italic;
+            src: url('../assets/webfonts/SkemaProDisplay-MediumItalic.woff2') format('woff2'),
+                 url('../assets/webfonts/SkemaProDisplay-MediumItalic.woff') format('woff');
+        }
+
+        /* Base styles */
+        :root {
+            --bg-color: #1A2B3C;
+            --text-color: #F0F4F8;
+            --dark-text-color: #0A1A2A;
+            --accent-color: #4E92DF;
+            --success-color: #3EB489;
+            --section-padding: 3rem 0;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'SkemaProDisplay', sans-serif;
+            scroll-behavior: smooth;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        /* Case study container */
+        .case-study-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 6rem 2rem;
+            position: relative;
+        }
+
+          .other-projects-section {
+    margin-top: 2rem;
+    padding-top: 2rem;
+margin-bottom: 4rem;
+    border-top: 1px solid rgba(240, 244, 248, 0.2);
+    max-width: 800px;       /* align with case-study-container */
+    margin-left: auto;      /* center align */
+    margin-right: auto;
+    padding-left: 1.5rem;   /* match internal padding */
+    padding-right: 1.5rem;
+}
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.project-image-container {
+    width: 100%;
+    height: 140px; /* slightly taller for consistency */
+    overflow: hidden;
+    position: relative;
+}
+.project-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-card-arrow svg {
+    width: 20px;
+    height: 20px;
+    stroke-width: 1.5; /* thinner so it feels balanced */
+}
+
+        .project-card-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.project-card-title {
+    font-size: 1.3rem;
+    font-weight: 200;
+    margin-bottom: 0.75rem;
+    color: var(--text-color);
+}
+
+.project-card-description {
+    font-size: 1rem;
+    font-weight: 100;
+    line-height: 1.6;
+    color: var(--text-color);
+    opacity: 0.85;
+    flex-grow: 1; /* pushes arrow down on desktop */
+}
+
+.project-card-arrow {
+    margin-top: 1rem;
+    align-self: flex-end;
+    display: flex;
+    justify-content: flex-end;
+}
+
+        .toc-container {
+    position: fixed;
+    top: 50%;
+    right: 2rem;
+    transform: translateY(-50%);
+    background-color: rgba(26, 43, 60, 0.9);
+    backdrop-filter: blur(10px);
+    border-radius: 8px;
+    padding: 1.5rem 1rem;
+    z-index: 99;
+    max-width: 200px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    opacity: 0.9;
+    transition: opacity 0.3s ease;
+}
+
+.toc-container:hover {
+    opacity: 1;
+}
+
+.toc-header {
+    font-family: 'SkemaProDisplay', sans-serif;
+    font-weight: 200;
+    font-size: 0.9rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+    text-align: center;
+    opacity: 0.8;
+}
+
+.toc-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.toc-item {
+    margin-bottom: 0.5rem;
+}
+
+.toc-link {
+    display: block;
+    font-family: 'SkemaProDisplay', sans-serif;
+    font-weight: 100;
+    font-size: 0.8rem;
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    opacity: 0.7;
+    transition: all 0.3s ease;
+    position: relative;
+    border-left: 2px solid transparent;
+}
+
+.toc-link:hover {
+    opacity: 1;
+    background-color: rgba(255, 255, 255, 0.05);
+    transform: translateX(2px);
+}
+
+.toc-link.active {
+    opacity: 1;
+    color: var(--accent-color);
+    background-color: rgba(78, 146, 223, 0.1);
+    border-left-color: var(--accent-color);
+}
+
+/* Easy reading mode styles for TOC */
+body.easy-reading .toc-container {
+    background-color: rgba(240, 244, 248, 0.95);
+    border-color: rgba(10, 26, 42, 0.1);
+}
+
+body.easy-reading .toc-link.active {
+    color: var(--accent-color);
+    background-color: rgba(26, 101, 192, 0.1);
+}
+        /* Back to projects arrow */
+       .back-to-projects {
+            position: absolute;
+            top: 3.5rem;
+            left: 2rem;
+            font-weight: 100;
+            display: flex;
+            align-items: center;
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 1rem;
+            opacity: 0.8;
+            transition: opacity 0.3s;
+            font-family: 'SkemaProDisplay', sans-serif;
+        }
+
+        .back-to-projects:hover {
+            opacity: 1;
+        }
+
+       .back-to-projects svg {
+            margin-right: 0.3rem;
+            margin-bottom: 0.1rem;
+            width: 24px;
+            height: 20px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        /* Project timeframe - positioned at upper left with increased margin */
+        .project-timeframe {
+            font-family: 'SkemaProDisplay', sans-serif;
+            font-weight: 200;
+            font-size: 1.2rem;
+            color: var(--text-color);
+            opacity: 0.8;
+            position: absolute;
+            top: 8rem;
+            left: 2rem;
+        }
+
+        /* Case study header */
+        .case-study-header {
+            text-align: center;
+            margin-bottom: 4rem;
+            margin-top: 5rem;
+        }
+
+        .case-study-title {
+            font-family: 'SkemaProDisplay', sans-serif;
+            font-weight: 200;
+            font-size: 3.5rem;
+            letter-spacing: -0.02em;
+            color: var(--text-color);
+            margin: 0 0 1.5rem 0;
+            line-height: 1.2;
+        }
+
+        /* Divider line */
+        .divider {
+            width: 50px;
+            height: 2px;
+            background-color: var(--text-color);
+            margin: 0 auto 2rem auto;
+        }
+
+        /* Case study subheader */
+        .case-study-subheader {
+            font-family: 'SkemaProDisplay', sans-serif;
+            font-weight: 100;
+            font-size: 1.5rem;
+            line-height: 1.5;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        /* Case study content */
+        .case-study-content {
+            font-family: 'SkemaProDisplay', sans-serif;
+            font-weight: 100;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-color);
+            opacity: 0.9;
+        }
+
+        /* Section heading */
+        .section-heading {
+            font-family: 'SkemaProDisplay', sans-serif;
+            font-weight: 200;
+            font-size: 1.8rem;
+            margin-top: 3rem;
+            margin-bottom: 1.5rem;
+            color: var(--accent-color);
+        }
+
+        /* Paragraphs in case study */
+        .case-study-content p {
+            margin-bottom: 1.5rem;
+        }
+
+        /* Wide image container */
+        .wide-image-container {
+            width: 100vw;
+            max-width: 1200px;
+            margin-left: 50%;
+            transform: translateX(-50%);
+            margin-top: 3rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        .wide-image {
+            width: 50%;
+            height: auto;
+            max-height: 700px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .image-caption {
+            font-family: 'SkemaProDisplay', sans-serif;
+            font-style: italic;
+            font-weight: 200;
+            font-size: 0.9rem;
+            color: var(--text-color);
+            opacity: 0.7;
+            margin-top: 0.5rem;
+            text-align: center;
+            padding: 0 1rem;
+        }
+
+.image-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.image-modal.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-image {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.wide-image {
+    cursor: pointer; /* Add this to your existing .wide-image style */
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+        /* Project metrics */
+        .metrics-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin: 3rem 0;
+            gap: 1.5rem;
+        }
+
+        .metric-card {
+            flex: 1 1 calc(33% - 1.5rem);
+            min-width: 200px;
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .metric-value {
+            font-size: 2.5rem;
+            font-weight: 200;
+            color: var(--success-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .metric-label {
+            font-size: 1rem;
+            font-weight: 100;
+            opacity: 0.8;
+        }
+
+        /* Tech stack list */
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .tech-item {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 100;
+        }
+
+        /* Quote section */
+        .quote-section {
+            margin: 3rem 0;
+            padding: 2rem;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-left: 3px solid var(--accent-color);
+            font-style: italic;
+        }
+
+        .quote-text {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .quote-author {
+            font-size: 1rem;
+            font-weight: 200;
+            opacity: 0.8;
+            text-align: right;
+        }
+
+        /* Project timeline */
+        .timeline {
+            margin: 3rem 0;
+            position: relative;
+        }
+
+        .timeline-line {
+            position: absolute;
+            left: 15px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .timeline-event {
+            position: relative;
+            padding-left: 50px;
+            margin-bottom: 2rem;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 8px;
+            top: 0.5rem;
+            width: 16px;
+            height: 16px;
+            background-color: var(--accent-color);
+            border-radius: 50%;
+        }
+
+        .timeline-date {
+            font-size: 0.9rem;
+            font-weight: 100;
+            opacity: 0.7;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-title {
+            font-size: 1.2rem;
+            font-weight: 200;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-description {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* Challenges and solutions */
+        .challenge-solution {
+            margin: 2rem 0;
+        }
+
+        .challenge-title {
+            font-size: 1.2rem;
+            font-weight: 200;
+            color: var(--accent-color);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Back link - improved styling */
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            margin-top: 4rem;
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 0.9rem;
+            padding: 0.5rem 1rem;
+            border: 1px solid currentColor;
+            border-radius: 4px;
+            transition: all 0.3s;
+            font-family: 'SkemaProDisplay', sans-serif;
+            font-weight: 100;
+        }
+
+        .back-link:hover {
+            background-color: rgba(240, 244, 248, 0.1);
+        }
+
+        .back-link svg {
+            margin-right: 0.5rem;
+            width: 16px;
+            height: 16px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        /* Reading mode switch */
+        .switch-container {
+            position: fixed;
+            top: 3rem;
+            right: 22rem;
+            display: flex;
+            align-items: center;
+            background-color: rgba(26, 43, 60, 0.7);
+            padding: 8px 12px;
+            border-radius: 20px;
+            z-index: 100;
+            backdrop-filter: blur(4px);
+            gap: 8px;
+        }
+
+/* Theme icons */
+.theme-icon {
+    width: 18px;
+    height: 18px;
+    stroke: var(--text-color);
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
+}
+
+.theme-icon.sun-icon {
+    opacity: 0.4;
+}
+
+.theme-icon.moon-icon {
+    opacity: 0.8;
+}
+
+/* Update icon opacity based on theme */
+body.easy-reading .theme-icon.sun-icon {
+    opacity: 0.8;
+}
+
+body.easy-reading .theme-icon.moon-icon {
+    opacity: 0.4;
+}
+
+        .switch-label {
+            margin-right: 10px;
+            font-size: 0.9rem;
+            font-weight: 100;
+            color: var(--text-color);
+        }
+
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 40px;
+            height: 22px;
+        }
+
+        .switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #2c3e50;
+            transition: .4s;
+            border-radius: 34px;
+        }
+
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 16px;
+            width: 16px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+
+        input:checked + .slider {
+            background-color: #F0F4F8;
+        }
+
+        input:checked + .slider:before {
+            transform: translateX(18px);
+            background-color: #1A2B3C;
+        }
+
+        /* Back to top button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background-color: rgba(70, 90, 110, 0.8);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            opacity: 0;
+            transition: opacity 0.3s, background-color 0.3s;
+            visibility: hidden;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: rgba(90, 110, 130, 0.9);
+        }
+
+        .back-to-top svg {
+            width: 24px;
+            height: 24px;
+            fill: none;
+            stroke: var(--text-color);
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        /* Easy reading mode */
+        body.easy-reading {
+            --bg-color: #F0F4F8;
+            --text-color: #0A1A2A;
+            --accent-color: #1A65C0;
+            --success-color: #1E8A60;
+        }
+
+        body.easy-reading .tech-item {
+        background-color: rgba(26, 101, 192, 0.15);
+       border: 1px solid rgba(26, 101, 192, 0.3);
+       color: var(--text-color);
+}
+
+       body.easy-reading .timeline-line {
+       background-color: rgba(10, 26, 42, 0.3);
+}
+
+body.easy-reading .device-toggle {
+    background: rgba(26, 101, 192, 0.1);
+    border: 1px solid rgba(26, 101, 192, 0.3);
+}
+
+body.easy-reading .device-option {
+    color: rgba(10, 26, 42, 0.7);
+}
+
+body.easy-reading .device-option.active {
+    background: linear-gradient(135deg, #1A65C0 0%, #2c5aa0 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(26, 101, 192, 0.3);
+}
+
+body.easy-reading .device-option:not(.active):hover {
+    color: rgba(10, 26, 42, 0.9);
+    background: rgba(26, 101, 192, 0.08);
+}
+
+        /* Video container */
+        .video-container {
+        width: 100%;
+        max-width: 1000px;
+        margin: 2rem auto;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        position: relative;
+    }
+
+       /* Mobile device frame */
+        .video-container.mobile-frame {
+            max-width: 350px;
+            background: linear-gradient(145deg, #243548, #1A2B3C);
+            border-radius: 35px;
+            padding: 20px 12px 30px 12px;
+            box-shadow:
+                0 8px 30px rgba(0, 0, 0, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1),
+                inset 0 -1px 0 rgba(0, 0, 0, 0.5),
+            0 0 0 1px rgba(255, 255, 255, 0.05);
+            position: relative;
+        }
+
+        .video-container.mobile-frame::before {
+            content: '';
+            position: absolute;
+            top: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(90deg, #333, #555);
+            border-radius: 2px;
+            box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .video-container.mobile-frame::after {
+            content: '';
+            position: absolute;
+            bottom: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(90deg, #444, #666);
+            border-radius: 2px;
+            box-shadow:
+                inset 0 1px 1px rgba(255, 255, 255, 0.1),
+                0 1px 2px rgba(0, 0, 0, 0.3);
+        }
+
+        .video-container.mobile-frame .feature-video {
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+
+    .feature-video {
+        width: 100%;
+        height: auto;
+        display: block;
+       transition: opacity 0.3s ease;
+
+    }
+
+    /* Custom video controls */
+    .video-controls {
+        position: absolute;
+        bottom: 15px;
+        right: 15px;
+        display: flex;
+        gap: 10px;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        background: rgba(0, 0, 0, 0.5);
+        padding: 8px;
+        border-radius: 20px;
+    }
+
+    .video-container:hover .video-controls {
+        opacity: 1;
+    }
+
+    .video-controls button {
+        background: none;
+        border: none;
+        color: white;
+        font-size: 18px;
+        cursor: pointer;
+        width: 30px;
+        height: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.2s;
+    }
+
+    .video-controls button:hover {
+        transform: scale(1.2);
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    /* Loading spinner */
+    .loading-spinner {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: rgba(0, 0, 0, 0.3);
+    }
+
+    .spinner {
+        width: 40px;
+        height: 40px;
+        border: 4px solid rgba(255, 255, 255, 0.5);
+        border-radius: 50%;
+        border-top-color: white;
+        animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+        to { transform: rotate(360deg); }
+        }
+
+ /* Device Toggle Styles */
+        .device-toggle-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 1.5rem auto;
+            max-width: 1000px;
+            gap: 1rem;
+        }
+
+        .device-toggle {
+            display: flex;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            padding: 4px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        .device-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            border-radius: 46px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.6);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .device-option.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .device-option:not(.active):hover {
+            color: rgba(255, 255, 255, 0.8);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .device-icon {
+            width: 18px;
+            height: 18px;
+            transition: transform 0.3s ease;
+        }
+
+        .device-option.active .device-icon {
+            transform: scale(1.1);
+        }
+
+        /* Video transition effects */
+        .video-switching {
+            opacity: 0.7;
+        }
+
+/* Mobile video container adjustments - triggered by data attribute or class */
+.video-container[data-current-device="mobile"],
+.video-container.showing-mobile {
+    max-width: 350px !important;
+    max-height: 70vh;
+    aspect-ratio: 9/16;
+    margin: 1rem auto;
+}
+
+/* Mobile video element adjustments */
+.video-container[data-current-device="mobile"] .feature-video,
+.video-container.showing-mobile .feature-video {
+    object-fit: contain;
+    max-height: 70vh;
+    width: 100%;
+    height: auto;
+}
+
+/* Enhanced mobile frame for mobile videos */
+.video-container[data-current-device="mobile"].mobile-frame,
+.video-container.showing-mobile.mobile-frame {
+    max-width: 350px !important;
+    max-height: 75vh;
+    padding: 20px 12px 30px 12px;
+background: linear-gradient(145deg, #243548, #1A2B3C);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.video-container[data-current-device="mobile"].mobile-frame .feature-video,
+.video-container.showing-mobile.mobile-frame .feature-video {
+    max-height: 65vh;
+    border-radius: 15px;
+}
+
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+    other-projects-section {
+        padding-left: 1rem;
+        padding-right: 1rem;
+                margin-top: 1.5rem;
+                margin-bottom: 3rem;
+    }
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image-container {
+        height: 180px; /* Even smaller on mobile */
+    }
+
+    .project-card-content {
+        padding: 1rem;
+        min-height: auto;
+    }
+
+    .project-card-title {
+        font-size: 1rem; /* Smaller text on mobile */
+    }
+
+    .project-card-description {
+        font-size: 0.85rem;
+        line-height: 1.3;
+    }
+    .toc-container {
+        display: none;
+    }
+.project-timeframe {
+        font-family: 'SkemaProDisplay', sans-serif;
+        font-weight: 200;
+        font-size: 1rem; /* Reduced from 1.2rem */
+        position: static; /* Changed from absolute */
+        text-align: center;
+        margin-bottom: 1.5rem;
+        margin-top: 2rem;
+        left: auto; /* Reset absolute positioning */
+        top: auto; /* Reset absolute positioning */
+    }
+
+           .case-study-container {
+                padding: 5rem 1.5rem 4rem;
+            }
+
+            .back-to-projects {
+                top: 1.3rem;
+                left: 1.5rem;
+            }
+
+            .case-study-header {
+                margin-top: 0;
+                margin-bottom: 2.5rem;
+            }
+
+            .case-study-title {
+                font-size: 2.2rem;
+            }
+
+            .case-study-subheader {
+                font-size: 1.2rem;
+                padding: 0 1rem;
+                line-height: 1.4;
+            }
+
+            .metric-card {
+                flex: 1 1 100%;
+            }
+
+            .wide-image-container {
+                width: 100%;
+                margin-left: 0;
+                transform: none;
+                margin-top: 2rem;
+                margin-bottom: 2rem;
+            }
+
+            .wide-image {
+                max-height: 400px;
+            }
+
+          .switch-container {
+             top: 13.5px;
+             right: 10px;
+             padding: 6px 10px; /* Slightly smaller padding */
+            border-radius: 16px; /* Smaller border radius */
+               gap: 6px;
+    }
+
+    .theme-icon {
+        width: 16px;
+        height: 16px;
+    }
+
+    .switch-label {
+        margin-right: 8px;
+    }
+
+    .switch {
+        width: 36px; /* Smaller switch */
+        height: 20px;
+    }
+
+    .slider:before {
+        height: 14px; /* Smaller slider dot */
+        width: 14px;
+        left: 3px;
+        bottom: 3px;
+    }
+
+    input:checked + .slider:before {
+        transform: translateX(16px); /* Adjusted for smaller switch */
+    }
+            .back-to-top {
+                bottom: 20px;
+                right: 20px;
+                width: 40px;
+                height: 40px;
+            }
+
+.device-toggle-container {
+                margin: 1rem auto;
+            }
+
+            .device-option {
+                padding: 8px 16px;
+                font-size: 0.8rem;
+            }
+
+            .device-icon {
+                width: 16px;
+                height: 16px;
+            }
+.video-container[data-current-device="mobile"],
+    .video-container.showing-mobile {
+        max-width: 85vw !important;
+        max-height: 60vh;
+    }
+
+    .video-container[data-current-device="mobile"] .feature-video,
+    .video-container.showing-mobile .feature-video {
+        max-height: 60vh;
+    }
+
+    .video-container[data-current-device="mobile"].mobile-frame,
+    .video-container.showing-mobile.mobile-frame {
+        max-width: 85vw !important;
+        max-height: 65vh;
+        padding: 15px 10px 25px 10px;
+    }
+
+    .video-container[data-current-device="mobile"].mobile-frame .feature-video,
+    .video-container.showing-mobile.mobile-frame .feature-video {
+        max-height: 55vh;
+    }
+        }
+
+      @media (max-width: 480px) {
+
+          .projects-grid {
+        gap: 0.75rem;
+    }
+
+    .project-image-container {
+        height: 140px; /* Very compact on small screens */
+    }
+
+    .project-card-content {
+        padding: 0.75rem;
+    }
+
+    .project-card-title {
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .project-card-description {
+        font-size: 0.75rem;
+    }
+
+    .project-card-arrow {
+        top: 0.75rem;
+        right: 0.75rem;
+        width: 14px;
+        height: 14px;
+    }
+    .case-study-container {
+        padding: 4rem 1rem 3rem;
+    }
+
+    .back-to-projects {
+        top: 1rem;
+        left: 1rem;
+    }
+
+    .project-timeframe {
+        font-size: 0.9rem; /* Even smaller for very small screens */
+        margin-top: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .case-study-title {
+        font-size: 2rem; /* Smaller for very small screens */
+        padding: 0 0.25rem; /* Reduced padding */
+    }
+
+    .case-study-subheader {
+        font-size: 1.1rem;
+        padding: 0 0.5rem; /* Reduced padding */
+    }
+
+    .case-study-content {
+        font-size: 1rem;
+    }
+
+    .wide-image {
+        max-height: 300px;
+    }
+
+    .section-heading {
+        font-size: 1.5rem;
+    }
+
+    /* Extra small switch for very small screens */
+    .switch-container {
+        padding: 4px 8px;
+        border-radius: 14px;
+        gap: 4px;
+    }
+
+       .theme-icon {
+        width: 14px;
+        height: 14px;
+    }
+
+    .switch-label {
+        font-size: 0.8rem;
+        margin-right: 6px;
+    }
+
+    .switch {
+        width: 32px;
+        height: 18px;
+    }
+
+    .slider:before {
+        height: 12px;
+        width: 12px;
+        left: 3px;
+        bottom: 3px;
+    }
+
+    input:checked + .slider:before {
+        transform: translateX(14px);
+    }
+
+.video-container[data-current-device="mobile"],
+    .video-container.showing-mobile {
+        max-width: 90vw !important;
+        max-height: 50vh;
+    }
+
+    .video-container[data-current-device="mobile"] .feature-video,
+    .video-container.showing-mobile .feature-video {
+        max-height: 50vh;
+    }
+
+    .video-container[data-current-device="mobile"].mobile-frame,
+    .video-container.showing-mobile.mobile-frame {
+        max-width: 90vw !important;
+        max-height: 55vh;
+        padding: 12px 8px 20px 8px;
+    }
+
+    .video-container[data-current-device="mobile"].mobile-frame .feature-video,
+    .video-container.showing-mobile .feature-video {
+        max-height: 45vh;
+    }
+
+}
+    </style>
+</head>
+<body>
+      <!-- Back to top button -->
+      <div class="back-to-top" id="backToTop">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </div>
+
+  <!-- Theme toggle switch -->
+    <div class="switch-container">
+        <svg class="theme-icon moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <label class="switch">
+            <input type="checkbox" id="themeToggle">
+            <span class="slider"></span>
+        </label>
+        <svg class="theme-icon sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+    </div>
+
+   <!-- Table of Contents - Desktop -->
+<div class="toc-container">
+    <div class="toc-header">Contents</div>
+    <nav class="toc-nav">
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#market-context" class="toc-link">Market context</a></li>
+        <li class="toc-item"><a href="#finding-buyers" class="toc-link">Finding buyers</a></li>
+        <li class="toc-item"><a href="#demos-and-offers" class="toc-link">Demos and offers</a></li>
+        <li class="toc-item"><a href="#onboarding" class="toc-link">Onboarding</a></li>
+        <li class="toc-item"><a href="#results" class="toc-link">Results</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="case-study-container">
+
+    <!-- Back to projects arrow link -->
+    <a href="value-delivered.html" class="back-to-projects">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <line x1="19" y1="12" x2="5" y2="12"></line>
+        <polyline points="12 19 5 12 12 5"></polyline>
+      </svg>
+      Back
+    </a>
+
+    <p class="project-timeframe">2026</p>
+
+    <div class="case-study-header">
+      <h1 class="case-study-title">Taking CompensationX to Market in Croatia</h1>
+
+      <p class="case-study-subheader">
+        How I built a Croatian customer base for a B2B salary benchmarking platform, from the first sales calls through onboarding.
+      </p>
+    </div>
+
+    <div class="case-study-content">
+      <h2 class="section-heading" id="market-context">Market context</h2>
+      <p>
+        In 2026, I built the Croatian market for CompensationX, a B2B salary and benefits benchmarking platform, from zero to <strong>around 35 B2B clients</strong>. I led sales locally, from identifying target companies and making the first calls to running demos, sending proposals, negotiating agreements, and coordinating onboarding.
+      </p>
+
+      <div class="wide-image-container">
+        <img src="assets/croatia-market-launch.jpg" alt="Illustration of the Zagreb skyline and rooftops" class="wide-image" width="1320" height="880" loading="lazy" onclick="openModal(this)">
+      </div>
+      <div class="image-modal" id="imageModal" onclick="closeModal()">
+        <img src="" alt="" class="modal-image" onclick="event.stopPropagation()">
+      </div>
+
+      <h2 class="section-heading" id="finding-buyers">Finding buyers</h2>
+      <p>
+        I used cold outreach, partnerships, webinars, and industry events to find companies reviewing pay. Finance teams wanted to know whether the next salary budget reflected the local market. HR teams wanted to know whether we had enough data on the roles they actually hired for.
+      </p>
+      <p>
+        Those questions shaped the demos. After one meeting, a buyer asked for Croatian coverage for <strong>five specific roles</strong>. I sent them the breakdown so they could see whether the benchmark was relevant before taking the proposal further.
+      </p>
+
+      <h2 class="section-heading" id="demos-and-offers">Demos and offers</h2>
+      <p>
+        For each active offer, I tracked who had to review it, what questions were still open, and when a decision was likely. Sometimes the buyer needed more detail on how the data was collected or handled. Sometimes they needed the offer in time for the next budget discussion. I used that information to decide what to send and when to follow up.
+      </p>
+      <p>
+        One prospect registered for the October webinar and missed the live session. I used the materials to start a conversation, booked a demo, and sent an offer. I followed up on privacy questions and the buyer’s internal review. <strong>They signed that month</strong>, and I coordinated the handoff to onboarding.
+      </p>
+
+      <h2 class="section-heading" id="onboarding">Onboarding</h2>
+      <p>
+        One company told me that the agreement and the work of mapping its salary data made onboarding feel too heavy. I checked with the team, explained that the platform’s terms could cover that account, and asked what minimum data we’d need to help with the mapping. That conversation showed me what to explain earlier in future sales calls and gave the product team a specific onboarding issue to address.
+      </p>
+
+      <h2 class="section-heading" id="results">Results</h2>
+      <div class="metrics-container">
+        <div class="metric-card">
+          <div class="metric-value">272</div>
+          <div class="metric-label">CRM records across prospecting, deal follow-up, and account work</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">30+</div>
+          <div class="metric-label">Documented demos and buyer meetings completed</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">30+</div>
+          <div class="metric-label">Documented offers sent, including pilot and renewal offers</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">52</div>
+          <div class="metric-label">Recorded October webinar registrations, 40 before it started</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">40+</div>
+          <div class="metric-label">Companies in the Croatian benchmark by November</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">4,000+</div>
+          <div class="metric-label">Salary records in the Croatian benchmark by November</div>
+        </div>
+      </div>
+      <p>
+        By November, I could go back to prospects with a Croatian benchmark covering <strong>40+ companies and 4,000+ salary records</strong>. For accounts that had asked about local coverage earlier in the year, I had something concrete to show them. I could reopen the conversation around the roles they needed to benchmark and the pay decisions they were about to make.
+      </p>
+
+      <div class="contact-section">
+        <h2 class="section-heading">Discuss this project</h2>
+        <p>Get in touch if you’d like to talk about taking a B2B product into a new market.</p>
+      </div>
+    </div>
+
+    <div class="other-projects-section">
+      <h2 class="section-heading">Explore Other Projects</h2>
+      <div class="projects-grid">
+        <a href="outreach.html" class="project-card">
+          <div class="project-image-container">
+            <img src="https://oetriadqxluedjcqvitc.supabase.co/storage/v1/object/public/tonikukoc/New-pipeline-image.jpg" alt="" class="project-image">
+          </div>
+          <div class="project-card-content">
+            <h3 class="project-card-title">Creating Pipeline From Zero</h3>
+            <p class="project-card-description">How I built outbound pipelines for investor outreach, partnerships, and B2B sales.</p>
+            <div class="project-card-arrow">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </div>
+          </div>
+        </a>
+        <a href="masterclass-project.html" class="project-card">
+          <div class="project-image-container">
+            <img src="assets/masterclass-platform.jpg" alt="" class="project-image">
+          </div>
+          <div class="project-card-content">
+            <h3 class="project-card-title">Masterclass Platform</h3>
+            <p class="project-card-description">Built a scalable learning platform serving over 1,000 active users.</p>
+            <div class="project-card-arrow">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+    <!-- Scripts section -->
+    <script>
+       // Back to top functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const backToTopButton = document.getElementById('backToTop');
+
+    // Show/hide back to top button based on scroll position
+    window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+            backToTopButton.classList.add('visible');
+        } else {
+            backToTopButton.classList.remove('visible');
+        }
+    });
+
+    // Scroll to top when button is clicked
+    backToTopButton.addEventListener('click', function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+
+    // Theme toggle
+            const themeToggle = document.getElementById('themeToggle');
+            const bodyElement = document.body;
+
+            themeToggle.addEventListener('change', function() {
+                if (this.checked) {
+                    // Checked = Day mode (light theme)
+                    bodyElement.classList.add('easy-reading');
+                    localStorage.setItem('theme', 'light');
+                } else {
+                    // Unchecked = Night mode (dark theme)
+                    bodyElement.classList.remove('easy-reading');
+                    localStorage.setItem('theme', 'dark');
+                }
+            });
+
+            // Check if light theme was previously enabled
+            if (localStorage.getItem('theme') === 'light') {
+                themeToggle.checked = true;
+                bodyElement.classList.add('easy-reading');
+            }
+
+    // Timeline animation on scroll
+    const timelineEvents = document.querySelectorAll('.timeline-event');
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, {
+        threshold: 0.2
+    });
+
+    timelineEvents.forEach(event => {
+        observer.observe(event);
+    });
+
+    // VIDEO FUNCTIONALITY - All video-related code in one place
+    const video = document.getElementById('demo-video');
+    const playPauseBtn = document.getElementById('play-pause-btn');
+    const muteBtn = document.getElementById('mute-btn');
+    const loadingSpinner = document.querySelector('.loading-spinner');
+    const playIcon = document.querySelector('.play-icon');
+    const pauseIcon = document.querySelector('.pause-icon');
+    const muteIcon = document.querySelector('.mute-icon');
+    const unmuteIcon = document.querySelector('.unmute-icon');
+
+    // Device toggle elements
+    const deviceOptions = document.querySelectorAll('.device-option');
+    let currentDevice = 'desktop';
+
+    // Force hide loading spinner after 2 seconds as a fallback
+    setTimeout(function() {
+        loadingSpinner.style.display = 'none';
+    }, 2000);
+
+    // Better event handling for video loading
+    function hideSpinner() {
+        loadingSpinner.style.display = 'none';
+    }
+
+    // Multiple events to ensure spinner hides properly
+    video.addEventListener('canplay', hideSpinner);
+    video.addEventListener('playing', hideSpinner);
+    video.addEventListener('loadeddata', hideSpinner);
+
+    // If video is already loaded/cached
+    if (video.readyState >= 3) {
+        hideSpinner();
+    }
+
+    // Handle play/pause button
+    playPauseBtn.addEventListener('click', function() {
+        if (video.paused || video.ended) {
+            video.play()
+                .then(() => {
+                    playIcon.classList.add('hidden');
+                    pauseIcon.classList.remove('hidden');
+                })
+                .catch(err => {
+                    console.error('Error playing video:', err);
+                });
+        } else {
+            video.pause();
+            playIcon.classList.remove('hidden');
+            pauseIcon.classList.add('hidden');
+        }
+    });
+
+    // Handle mute button
+    muteBtn.addEventListener('click', function() {
+        video.muted = !video.muted;
+        if (video.muted) {
+            unmuteIcon.classList.add('hidden');
+            muteIcon.classList.remove('hidden');
+        } else {
+            unmuteIcon.classList.remove('hidden');
+            muteIcon.classList.add('hidden');
+        }
+    });
+
+    // Update UI based on video state
+    video.addEventListener('pause', function() {
+        playIcon.classList.remove('hidden');
+        pauseIcon.classList.add('hidden');
+    });
+
+    video.addEventListener('play', function() {
+        playIcon.classList.add('hidden');
+        pauseIcon.classList.remove('hidden');
+        hideSpinner();
+    });
+
+    // Show loading spinner if video stalls
+    video.addEventListener('waiting', function() {
+        loadingSpinner.style.display = 'flex';
+    });
+
+    // DEVICE TOGGLE FUNCTIONALITY
+    deviceOptions.forEach(option => {
+        option.addEventListener('click', () => {
+            const selectedDevice = option.dataset.device;
+            const videoUrl = option.dataset.videoUrl;
+
+            if (selectedDevice !== currentDevice) {
+                switchVideo(videoUrl, selectedDevice);
+                updateActiveOption(option);
+            }
+        });
+    });
+
+    function switchVideo(videoUrl, device) {
+        const wasPlaying = !video.paused;
+        const currentTime = video.currentTime;
+
+        // Show loading spinner
+        loadingSpinner.style.display = 'flex';
+        video.classList.add('video-switching');
+
+        // Change video source
+        video.src = videoUrl;
+        currentDevice = device;
+
+    const videoContainer = document.querySelector('.video-container');
+    if (device === 'mobile') {
+        videoContainer.classList.add('showing-mobile');
+        videoContainer.classList.add('mobile-frame'); // Optional: add mobile frame styling
+    } else {
+        videoContainer.classList.remove('showing-mobile');
+        videoContainer.classList.remove('mobile-frame'); // Remove mobile frame for desktop
+    }
+
+        // Handle video loading
+        video.addEventListener('loadeddata', function onLoad() {
+            video.removeEventListener('loadeddata', onLoad);
+
+            // Hide loading spinner
+            hideSpinner();
+            video.classList.remove('video-switching');
+
+            // Try to maintain playback position (approximate)
+            video.currentTime = Math.min(currentTime, video.duration);
+
+            // Resume playback if it was playing
+            if (wasPlaying) {
+                video.play().catch(e => console.log('Autoplay prevented'));
+            }
+        });
+
+        // Handle loading errors
+        video.addEventListener('error', function onError() {
+            video.removeEventListener('error', onError);
+            hideSpinner();
+            video.classList.remove('video-switching');
+            console.error('Error loading video for', device);
+        });
+    }
+
+    function updateActiveOption(selectedOption) {
+        deviceOptions.forEach(option => {
+            option.classList.remove('active');
+        });
+        selectedOption.classList.add('active');
+    }
+});
+
+function openModal(img) {
+    const modal = document.getElementById('imageModal');
+    const modalImg = modal.querySelector('.modal-image');
+
+    modalImg.src = img.src;
+    modalImg.alt = img.alt;
+    modal.classList.add('active');
+    document.body.classList.add('modal-open');
+}
+
+function closeModal() {
+    const modal = document.getElementById('imageModal');
+    modal.classList.remove('active');
+    document.body.classList.remove('modal-open');
+}
+// TABLE OF CONTENTS SCROLLSPY FUNCTIONALITY
+const tocLinks = document.querySelectorAll('.toc-link');
+const sections = document.querySelectorAll('h2[id]');
+
+// Smooth scrolling for TOC links
+tocLinks.forEach(link => {
+    link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href').substring(1);
+        const targetSection = document.getElementById(targetId);
+
+        if (targetSection) {
+            const offsetTop = targetSection.offsetTop - 100;
+            window.scrollTo({
+                top: offsetTop,
+                behavior: 'smooth'
+            });
+        }
+    });
+});
+
+// Scrollspy functionality
+function updateActiveSection() {
+    const scrollPosition = window.scrollY + 200;
+    let currentSection = '';
+
+    // Find the last section that we've scrolled past
+    for (let i = sections.length - 1; i >= 0; i--) {
+        const section = sections[i];
+        const sectionTop = section.offsetTop;
+
+        if (scrollPosition >= sectionTop) {
+            currentSection = section.id;
+            break;
+        }
+    }
+
+    // If we haven't reached any section yet, use the first one
+    if (!currentSection && sections.length > 0) {
+        currentSection = sections[0].id;
+    }
+
+    // Update active TOC link
+    tocLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${currentSection}`) {
+            link.classList.add('active');
+        }
+    });
+}
+
+// Throttled scroll handler
+let scrollTimeout;
+window.addEventListener('scroll', function() {
+    if (scrollTimeout) {
+        clearTimeout(scrollTimeout);
+    }
+    scrollTimeout = setTimeout(updateActiveSection, 10);
+});
+
+// Initialize on page load
+updateActiveSection();
+    </script>
+</body>

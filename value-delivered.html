@@ -1658,9 +1658,9 @@ footer {
     </div>
     <div class="features-container">
         <!-- Feature 1 - -->
-<div class="feature-item animate-on-scroll">
+<div class="feature-item animate-on-scroll" data-result="feature1">
     <div class="feature-content">
-        <h3 class="feature-title" data-logo-overlap data-logo-overlap-mobile><a href="https://tonikukoc.me/outreach">Building Pipeline From Zero</a></h3>
+        <h3 class="feature-title" data-logo-overlap data-logo-overlap-mobile><a href="outreach.html">Creating Pipeline From Zero</a></h3>
         
         <div class="tech-logos">
     <div class="tech-logo">
@@ -1701,21 +1701,40 @@ footer {
 
         <div class="feature-line" data-logo-overlap data-logo-overlap-mobile></div>
         <p class="feature-description" data-logo-overlap data-logo-overlap-mobile>
-            Built pipeline from zero by identifying target accounts, running cold outreach, handling discovery calls, and moving prospects to demos and investor discussions.
+            I built outbound pipelines for investor outreach, partnerships, and B2B sales. Here’s how I choose who to contact, start conversations, and follow up across email, LinkedIn, and calls.
         </p>
     </div>
     <div class="feature-image" data-logo-overlap-mobile>
-        <img src="https://oetriadqxluedjcqvitc.supabase.co/storage/v1/object/public/tonikukoc/New-pipeline-image.jpg" alt="Building Pipeline From Zero">
+        <img src="https://oetriadqxluedjcqvitc.supabase.co/storage/v1/object/public/tonikukoc/New-pipeline-image.jpg" alt="Creating Pipeline From Zero">
         <div class="view-more-caption">
             <svg class="view-more-icon" viewBox="0 0 24 24" width="16" height="16">
                 <path fill="#F0F4F8" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
             </svg>
-            <span>View more</span>
+            <span data-case-study-caption>Read the case study</span>
         </div>
     </div>
 </div>
+        <!-- Croatia market launch -->
+        <div class="feature-item animate-on-scroll" data-result="croatia">
+            <div class="feature-content">
+                <h3 class="feature-title" data-logo-overlap data-logo-overlap-mobile><a href="croatia-market-launch.html">Taking CompensationX to Market in Croatia</a></h3>
+                <div class="feature-line" data-logo-overlap data-logo-overlap-mobile></div>
+                <p class="feature-description" data-logo-overlap data-logo-overlap-mobile>
+                    I built the Croatian market from zero to around 35 B2B clients in 2026. I managed the sales cycle from first contact to onboarding, with 30+ completed demos and buyer meetings and 30+ offers sent.
+                </p>
+            </div>
+            <div class="feature-image" data-logo-overlap-mobile>
+                <img src="assets/croatia-market-launch.jpg" alt="Illustration of the Zagreb skyline and rooftops" loading="lazy">
+                <div class="view-more-caption">
+                    <svg class="view-more-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                        <path fill="#F0F4F8" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                    </svg>
+                    <span data-case-study-caption>Read the case study</span>
+                </div>
+            </div>
+        </div>
         <!-- Feature 2 -->
-        <div class="feature-item animate-on-scroll">
+        <div class="feature-item animate-on-scroll" data-result="feature2">
             <div class="feature-content">
                 <h3 class="feature-title" data-logo-overlap data-logo-overlap-mobile><a href="https://tonikukoc.me/masterclass-project">Masterclass Platform</a></h3>
                 
@@ -1779,7 +1798,7 @@ footer {
         </div>
         
         <!-- Feature 2 - PROJECT OPS (MOVED UP) -->
-        <div class="feature-item animate-on-scroll">
+        <div class="feature-item animate-on-scroll" data-result="feature3">
             <div class="feature-content">
                 <h3 class="feature-title" data-logo-overlap data-logo-overlap-mobile><a href="https://tonikukoc.me/project-ops">Project Ops Leadership</a></h3>
                 
@@ -1848,7 +1867,7 @@ footer {
         </div>
         
         <!-- Feature 3 - CLOUD (MOVED DOWN) -->
-        <div class="feature-item animate-on-scroll">
+        <div class="feature-item animate-on-scroll" data-result="feature4">
             <div class="feature-content">
                 <h3 class="feature-title" data-logo-overlap data-logo-overlap-mobile><a href="https://tonikukoc.me/cloud-project">Cloud Recomposition</a></h3>
                 
@@ -2209,8 +2228,11 @@ const translations = {
             'explore_ai': 'View my vibe coding exploration projects',
             'explore_ai_expanded': 'Hide coding exploration projects',
             'coding_section_title': 'vibe coding exploration',
-            'feature1_title': 'Building sales pipeline (0 → 1)',
-            'feature1_desc': 'Built pipeline from zero by identifying target accounts, running cold outreach, handling discovery calls, and moving prospects to demos and investor discussions.',
+            'feature1_title': 'Creating Pipeline From Zero',
+            'feature1_desc': 'I built outbound pipelines for investor outreach, partnerships, and B2B sales. Here’s how I choose who to contact, start conversations, and follow up across email, LinkedIn, and calls.',
+            'croatia_title': 'Taking CompensationX to Market in Croatia',
+            'croatia_desc': 'I built the Croatian market from zero to around 35 B2B clients in 2026. I managed the sales cycle from first contact to onboarding, with 30+ completed demos and buyer meetings and 30+ offers sent.',
+            'read_case_study': 'Read the case study',
             'feature2_title': 'Live Masterclass Platform',
             'feature2_desc': 'Launched a new revenue stream for a startup. Validated demand through conversations with creators on the platform. The platform reached 5,000+ viewers and increased revenue by 25% over three quarters.',
             'feature3_title': 'Ops as a Growth Tool',
@@ -2247,8 +2269,11 @@ const translations = {
             'explore_ai': 'Voir mes projets d\'exploration de codage',
             'explore_ai_expanded': 'Masquer les projets d\'exploration de codage',
             'coding_section_title': 'exploration de codage vibe',
-            'feature1_title': 'Construction de Pipeline Depuis Zéro',
-            'feature1_desc': 'Construit un pipeline depuis zéro en identifiant les comptes cibles, en exécutant la sensibilisation à froid, en gérant les appels de découverte et en déplaçant les prospects vers des démos et des discussions avec les investisseurs.',
+            'feature1_title': 'Construire un pipeline commercial à partir de zéro',
+            'feature1_desc': 'J’ai mis en place des démarches de prospection pour trouver des investisseurs, nouer des partenariats et développer les ventes B2B. J’y explique comment je choisis mes interlocuteurs, lance les échanges et assure le suivi par e-mail, sur LinkedIn et par téléphone.',
+            'croatia_title': 'Lancer CompensationX sur le marché croate',
+            'croatia_desc': 'En 2026, j’ai lancé CompensationX en Croatie et constitué une clientèle d’environ 35 entreprises. J’ai géré le cycle de vente du premier contact à l’intégration des clients, avec plus de 30 démos et rendez-vous commerciaux réalisés et plus de 30 offres envoyées.',
+            'read_case_study': 'Lire l’étude de cas',
             'feature2_title': 'Plateforme de Masterclass en Direct',
             'feature2_desc': 'Identifié et lancé un flux de revenus évolutif de streaming en direct pour artistes et éducateurs. Validé la demande avec les créateurs avant de développer l\'offre. Atteint 5 000+ spectateurs, augmenté les revenus de 25%, et généré 45% de croissance d\'utilisateurs sur 10+ masterclasses.',
             'feature3_title': 'Les Ops comme Outil de Croissance',
@@ -2285,8 +2310,11 @@ const translations = {
             'explore_ai': 'Pogledajte moje vibe coding projekte',
             'explore_ai_expanded': 'Sakrij vibe coding sekciju',
             'coding_section_title': 'vibe istraživanje kodiranja',
-            'feature1_title': 'Izgradnja prodajnog pipelinea (0 → 1)',
-            'feature1_desc': 'Izgradnja pipeline od nule identificirajući ICP-ove, outbound outreach, vodeći discovery poziva i dovođenje kvalificiranih prospekata do dema i razgovora s investitorima.',
+            'feature1_title': 'Kako sam od nule stvarao prodajne prilike',
+            'feature1_desc': 'Uspostavio sam proces za pronalaženje ulagača, partnera i B2B klijenata. Pokazujem kako biram kome se javiti, započinjem razgovor i održavam kontakt e-poštom, na LinkedInu i telefonom.',
+            'croatia_title': 'Izlazak CompensationX-a na hrvatsko tržište',
+            'croatia_desc': 'U 2026. pokrenuo sam prodaju CompensationX-a u Hrvatskoj i došao do približno 35 B2B klijenata. Vodio sam prodaju od prvog kontakta do uvođenja klijenata u platformu, uz više od 30 održanih demonstracija i sastanaka te više od 30 poslanih ponuda.',
+            'read_case_study': 'Pročitajte studiju slučaja',
             'feature2_title': 'Platforma za Live Masterclass',
             'feature2_desc': 'Pokrenuo novi revenue stream za startup. Potražnju validirao kroz razgovore s kreatorima na platformi. Platforma je dosegla 5.000+ gledatelja i povećala prihod za 25% kroz tri kvartala.',
             'feature3_title': 'Ops kao Alat za Rast',
@@ -2466,42 +2494,16 @@ function updateProvingValueLanguage(lang) {
     if (codingSectionTitle) {
         codingSectionTitle.textContent = translations[lang]['proving-value'].coding_section_title;
     }
-       // Update feature titles and descriptions
-    const featureTitles = document.querySelectorAll('.feature-title a');
-    const featureDescriptions = document.querySelectorAll('.feature-description');
-    const viewMoreCaptions = document.querySelectorAll('.view-more-caption span');
-    
-    // Update Feature 1
-    if (featureTitles.length > 0 && featureDescriptions.length > 0) {
-        featureTitles[0].textContent = translations[lang]['proving-value'].feature1_title;
-        featureDescriptions[0].textContent = translations[lang]['proving-value'].feature1_desc;
-    }
-    
-    // Update Feature 2
-    if (featureTitles.length > 1 && featureDescriptions.length > 1) {
-        featureTitles[1].textContent = translations[lang]['proving-value'].feature2_title;
-        featureDescriptions[1].textContent = translations[lang]['proving-value'].feature2_desc;
-    }
-    
-    // Update Feature 3
-    if (featureTitles.length > 2 && featureDescriptions.length > 2) {
-        // The third feature might not have an anchor tag
-        const feature3Title = document.querySelectorAll('.feature-title')[2];
-        if (feature3Title) {
-            if (feature3Title.querySelector('a')) {
-                feature3Title.querySelector('a').textContent = translations[lang]['proving-value'].feature3_title;
-            } else {
-                feature3Title.textContent = translations[lang]['proving-value'].feature3_title;
-            }
-        }
-        featureDescriptions[2].textContent = translations[lang]['proving-value'].feature3_desc;
-    }
+    const projectCopy = translations[lang]['proving-value'];
+    document.querySelectorAll('#features .feature-item[data-result]').forEach(item => {
+        const key = item.dataset.result;
+        const title = item.querySelector('.feature-title a') || item.querySelector('.feature-title');
+        const description = item.querySelector('.feature-description');
+        title.textContent = projectCopy[key + '_title'];
+        description.textContent = projectCopy[key + '_desc'];
+    });
 
-    // Update Feature 4
-if (featureTitles.length > 3 && featureDescriptions.length > 3) {
-  featureTitles[3].textContent = translations[lang]['proving-value'].feature4_title;
-  featureDescriptions[3].textContent = translations[lang]['proving-value'].feature4_desc;
-}
+    const viewMoreCaptions = document.querySelectorAll('.view-more-caption span');
 
     // Update coding feature content - UPDATED VERSION
 const codingFeatureTitles = document.querySelectorAll('.coding-feature-title');
@@ -2529,7 +2531,7 @@ if (codingFeatureDescriptions[1]) {
 
 // Update "View more" text
 viewMoreCaptions.forEach(caption => {
-    caption.textContent = translations[lang]['proving-value'].view_more;
+    caption.textContent = caption.hasAttribute('data-case-study-caption') ? projectCopy.read_case_study : projectCopy.view_more;
 });
 
 codingViewMoreCaptions.forEach(caption => {
