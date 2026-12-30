@@ -717,8 +717,12 @@ display: none;
     margin-bottom: 8rem;
 }
 
-.feature-item:last-child {
-    margin-bottom: 2rem; /* Override just for the last one */
+.feature-item[hidden] {
+    display: none;
+}
+
+.feature-item:nth-last-child(1 of .feature-item:not([hidden])) {
+    margin-bottom: 2rem;
 }
 
 .feature-content {
@@ -1932,7 +1936,7 @@ footer {
         </div>
         
         <!-- Feature 3 - CLOUD (MOVED DOWN) -->
-        <div class="feature-item animate-on-scroll" data-result="feature4">
+        <div class="feature-item animate-on-scroll" data-result="feature4" hidden>
             <div class="feature-content">
                 <h3 class="feature-title" data-logo-overlap data-logo-overlap-mobile><a href="https://tonikukoc.me/cloud-project">Cloud Recomposition</a></h3>
                 
