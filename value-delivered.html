@@ -178,19 +178,34 @@ body {
     position: relative;
 }
 
- .bold-toni::after {
+.bold-toni::after,
+.results-heading-text::after {
     content: '';
     display: inline-block;
     width: 0.17em;
     height: 0.17em;
     background-color: #F0F4F8;
     border-radius: 50%;
-    position: absolute;
-    bottom: 0.33em;
     opacity: 0;
     animation: fallFromSky 1.2s 0.8s ease-in forwards;
+}
+
+.bold-toni::after {
+    position: absolute;
+    bottom: 0.33em;
     margin-left: 0.2rem;
 }
+
+.results-heading-text {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.results-heading-text::after {
+    margin-inline-start: 0.06em;
+    vertical-align: baseline;
+}
+
 .bold-split {
     font-weight: 300;
     font-style: normal;
@@ -1659,9 +1674,7 @@ footer {
 <section id="home">
     <!-- Header -->
   <header id="header">
-        <h1 data-logo-overlap-mobile>
-            Results
-        </h1>
+        <h1 data-logo-overlap-mobile><span class="results-heading-text">Results</span></h1>
         
         <!-- Horizontal line -->
         <hr style="width: 3cm; height: 2px; background-color: #F0F4F8; border: none; margin: 1rem 0;">
@@ -2542,8 +2555,10 @@ function updateProvingValueLanguage(lang) {
     // Update the page title
     const pageTitle = document.querySelector('#header h1');
     if (pageTitle) {
-        const titleParts = translations[lang]['proving-value'].page_title.split(' ');
-        pageTitle.innerHTML = `${titleParts[0]} <span class="bold-toni">${titleParts[1] || ''}</span>`;
+        const titleText = document.createElement('span');
+        titleText.className = 'results-heading-text';
+        titleText.textContent = translations[lang]['proving-value'].page_title;
+        pageTitle.replaceChildren(titleText);
     }
     
     // Update the page description
