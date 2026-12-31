@@ -2209,6 +2209,15 @@ footer {
     </div>
 </section>
 
+<section id="how-i-use-ai" class="content-section practice-section">
+    <div class="section-content practice-content opening-hook-content">
+        <h2 class="about-header how-i-work-heading" data-translate="aiUseHeading" data-logo-overlap-mobile>How I use AI</h2>
+        <p class="about-subheader" data-translate="aiUseText" data-logo-overlap-mobile>
+            I use AI to research accounts, prepare for calls and draft outreach, offers and decks faster. I check what goes out, and the conversations are mine.
+        </p>
+    </div>
+</section>
+
 <!-- What This Looks Like in Practice Section -->
 <section id="practice-examples" class="content-section practice-section">
     <div class="section-content practice-content">
@@ -2843,6 +2852,9 @@ en: {
       'I handle the calls, offer and negotiation through to signature. Then I look after the client and the renewal.',
 
     /* APPROACH PAGE – PRACTICE */
+    aiUseHeading: 'How I use AI',
+    aiUseText: 'I use AI to research accounts, prepare for calls and draft outreach, offers and decks faster. I check what goes out, and the conversations are mine.',
+
     practiceHeading: 'Who I work with',
 
     /* BLOCK 1 */
@@ -2929,6 +2941,9 @@ en: {
       'Je gère les appels, l’offre et la négociation jusqu’à la signature. Ensuite, j’assure le suivi du client et le renouvellement du contrat.',
 
     /* APPROACH PAGE – PRACTICE */
+    aiUseHeading: 'Comment j’utilise l’IA',
+    aiUseText: 'J’utilise l’IA pour me renseigner sur les entreprises, préparer mes appels et rédiger plus vite mes messages de prospection, mes offres et mes présentations. Je relis ce que j’envoie et je mène moi-même les échanges.',
+
     practiceHeading: 'Avec qui je travaille',
 
     /* BLOCK 1 */
@@ -3012,6 +3027,9 @@ hr: {
       'Vodim razgovore, ponudu i pregovore do potpisa. Zatim se brinem o klijentu i obnovi ugovora.',
 
     /* APPROACH PAGE – PRACTICE */
+    aiUseHeading: 'Kako koristim umjetnu inteligenciju',
+    aiUseText: 'Umjetnu inteligenciju koristim za istraživanje tvrtki, pripremu za pozive i bržu izradu poruka, ponuda i prezentacija. Provjeravam sve što šaljem, a razgovore vodim osobno.',
+
     practiceHeading: 'S kim radim',
 
     /* BLOCK 1 */
@@ -3153,6 +3171,13 @@ if (howSection) {
     if (c4Text)  c4Text.textContent  = content.howCard4Text;
 }
 
+
+// Update the AI section
+const aiSection = document.querySelector('#how-i-use-ai');
+if (aiSection) {
+    aiSection.querySelector('[data-translate="aiUseHeading"]').textContent = content.aiUseHeading;
+    aiSection.querySelector('[data-translate="aiUseText"]').textContent = content.aiUseText;
+}
 
     // Update Practice section
 const practice = document.querySelector('#practice-examples');
