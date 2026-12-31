@@ -1248,6 +1248,70 @@ background: linear-gradient(145deg, #243548, #1A2B3C);
     }
 
 }
+
+        .market-conversion {
+            margin: 2rem 0 3rem;
+        }
+
+        .market-conversion-steps {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 2rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .market-conversion-steps li {
+            position: relative;
+            display: grid;
+            align-content: center;
+            gap: 0.4rem;
+            padding: 1.25rem 1rem;
+            background: rgba(165, 190, 215, 0.10);
+            border: 1px solid rgba(148, 174, 200, 0.28);
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .market-conversion-steps strong {
+            font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+            font-weight: 400;
+            line-height: 1.1;
+        }
+
+        .market-conversion-steps li > span:not(.market-conversion-arrow) {
+            font-size: 1.05rem;
+            line-height: 1.3;
+        }
+
+        .market-conversion-arrow {
+            position: absolute;
+            left: 100%;
+            top: 50%;
+            width: 2rem;
+            transform: translateY(-50%);
+            color: var(--text-color);
+            font-size: 1.25rem;
+            line-height: 1;
+        }
+
+        @media (max-width: 640px) {
+            .market-conversion-steps {
+                grid-template-columns: 1fr;
+                gap: 1.75rem;
+            }
+
+            .market-conversion-arrow {
+                top: 100%;
+                left: 50%;
+                width: 1.75rem;
+                height: 1.75rem;
+                display: grid;
+                place-items: center;
+                transform: translateX(-50%) rotate(90deg);
+            }
+        }
     </style>
 </head>
 <body>
@@ -1319,15 +1383,27 @@ background: linear-gradient(145deg, #243548, #1A2B3C);
     <div class="case-study-content">
       <h2 class="section-heading" id="market-context">Market context</h2>
       <p>
-        In 2026, I built the Croatian market for CompensationX, a B2B salary and benefits benchmarking platform, from zero to <strong>around 35 B2B clients</strong>. I led sales locally, from identifying target companies and making the first calls to running demos, sending proposals, negotiating agreements, and coordinating onboarding.
+        In 2026, I built the Croatian market for CompensationX, a B2B salary and benefits benchmarking platform, from zero to <strong>around 35 B2B companies on board</strong>. I led sales locally, from identifying target companies and making the first calls to running demos, sending proposals, negotiating agreements, and coordinating onboarding.
       </p>
 
-      <div class="wide-image-container">
-        <img src="assets/croatia-market-launch.jpg" alt="Illustration of the Zagreb skyline and rooftops" class="wide-image" width="1320" height="880" loading="lazy" onclick="openModal(this)">
-      </div>
-      <div class="image-modal" id="imageModal" onclick="closeModal()">
-        <img src="" alt="" class="modal-image" onclick="event.stopPropagation()">
-      </div>
+      <figure class="market-conversion" aria-label="Croatia sales pipeline">
+        <ol class="market-conversion-steps" role="list">
+          <li>
+            <strong>100+</strong>
+            <span>demos</span>
+            <span class="market-conversion-arrow" aria-hidden="true">→</span>
+          </li>
+          <li>
+            <strong>80+</strong>
+            <span>offers</span>
+            <span class="market-conversion-arrow" aria-hidden="true">→</span>
+          </li>
+          <li>
+            <strong>around 35</strong>
+            <span>B2B companies on board</span>
+          </li>
+        </ol>
+      </figure>
 
       <h2 class="section-heading" id="finding-buyers">Finding buyers</h2>
       <p>
@@ -1357,11 +1433,11 @@ background: linear-gradient(145deg, #243548, #1A2B3C);
           <div class="metric-label">CRM records across prospecting, deal follow-up, and account work</div>
         </div>
         <div class="metric-card">
-          <div class="metric-value">30+</div>
+          <div class="metric-value">100+</div>
           <div class="metric-label">Documented demos and buyer meetings completed</div>
         </div>
         <div class="metric-card">
-          <div class="metric-value">30+</div>
+          <div class="metric-value">80+</div>
           <div class="metric-label">Documented offers sent, including pilot and renewal offers</div>
         </div>
         <div class="metric-card">
@@ -1411,7 +1487,7 @@ background: linear-gradient(145deg, #243548, #1A2B3C);
           </div>
           <div class="project-card-content">
             <h3 class="project-card-title">Masterclass Platform</h3>
-            <p class="project-card-description">Built a scalable learning platform serving over 1,000 active users.</p>
+            <p class="project-card-description">Built a scalable learning platform that reached 5,000+ viewers.</p>
             <div class="project-card-arrow">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
